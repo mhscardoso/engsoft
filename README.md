@@ -23,6 +23,9 @@ Alunos:
 Utilizando o método MoSCoW, analisamos os desejos
 das partes interessadas.
 
+- Arnaldo Américo
+![Arnaldo Américo](./images/Arnaldo.png)
+
 - Armando Américo
 ![Armando Américo](./images/Armando.png)
 
