@@ -40,3 +40,12 @@ das partes interessadas.
 
 - Clientes
 ![Clientes](./images/Clientes.png)
+
+
+## BPMN (Forma atual dos processos)
+
+![BPMN](./images/BPMN.svg)
+
+## Casos de Uso
+
+![Diagrama de Casos de Uso](./images/UseCases.jpeg)
